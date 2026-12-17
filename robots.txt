@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dongqi-yang.github.io/quietword/sitemap.xml

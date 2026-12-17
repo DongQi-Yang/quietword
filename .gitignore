@@ -1,0 +1,4 @@
+.playwright/
+.playwright-mcp/
+__pycache__/
+*.tmp
